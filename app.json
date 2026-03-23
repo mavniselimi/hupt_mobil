@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "HUPT Mobile",
+    "slug": "hupt-mobile",
+    "scheme": "huptmobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.hupt.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
